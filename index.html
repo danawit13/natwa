@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>For You 🎂</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="./kf5h3ussuwhfhbr9lqw4.mp3" type="audio/mp3">
+</audio>
+
+<!-- VOICE MESSAGE -->
+<audio id="voiceMsg">
+    <source src="voice.mp3" type="audio/mp3">
+</audio>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <li onclick="goTo('page1')">Page 1</li>
+        <li onclick="goTo('page2')">Page 2</li>
+        <li onclick="goTo('page3')">Page 3</li>
+        <li onclick="goTo('page4')">Page 4</li>
+    </ul>
+</nav>
+
+
+
+<!-- LOGIN PAGE -->
+<section id="login" class="page active">
+    <h2 id="userName">Welcome</h2>
+    <div class="card">
+        
+        <button onclick="enterSite()">Unlock</button>
+    </div>
+</section>
+
+<!-- PAGE 1 -->
+<section id="page1" class="page">
+    <h1>HAPPY BIRTHDAY 🎂</h1>
+    <p>You are the greatest partner</p>
+
+    <img src="./photo_2026-03-19_21-54-08.jpg" class="profile">
+
+    <button onclick="goTo('page2')">here</button>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2" class="page">
+    <h2>Choose Your Surprise 🎉</h2>
+
+    <div class="options">
+        <div class="box" onclick="showCake()">🎂 Cake</div>
+       
+    </div>
+
+    <div id="cake" class="hidden">
+        <img src="./Where are my anime lovers at_ A client of mine….jpg">
+    </div>
+
+   
+
+    <button onclick="goTo('page3')">Next</button>
+</section>
+
+<!-- PAGE 3 -->
+<section id="page3" class="page">
+    <img src="./photo_2026-03-19_21-54-08.jpg" class="profile">
+    <p  class="long-text">hello dummy, sis actually😂 . 
+        anyways you are the greatest and kindest person i have ever know . 
+        at first i tought you were js weregna who will leave after sometime.
+         nat i hope that this year will be the best for you . 
+         obv it will best cuz am in it😎.  
+         despite ur gura and anadajnet u r great . 
+         natnael birhanu - you are my partner friend  
+         js everything that make me mad too but also u r reason for me to laugh . 
+         spending this year with you i ve learned much . 
+         this life is sh** but you are more than the sh** 
+          you will achieve your dream whether soon or later.
+          as your yewah sister i pray for you to have every great precious things in this world .
+           may god bless this year for u. also may this be the year u will have too many ertb.
+           HAPPY BIRTHDAY🎂🎂🎂 PARTNER💐💐</p>
+
+    <button onclick="goTo('page4')">Final</button>
+    <canvas id="fireworks"></canvas>
+</section>
+
+<!-- PAGE 4 -->
+<section id="page4" class="page">
+    <h1 class="final">HAPPY BIRTHDAY PARTNER 🎉</h1>
+
+  
+   
+    <button onclick="logout()">get back to real us😄</button>
+
+    <canvas id="fireworks"></canvas>
+</section>
+
+<script src="home.js
+"></script>
+</body>
+</html>
